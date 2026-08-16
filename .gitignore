@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environments
+venv/
+.venv/
+env/
+
+# Large / regeneratable artifacts — keep the repo light.
+# Comment these out if you want the trained model tracked in git.
+models/*.joblib
+models/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
